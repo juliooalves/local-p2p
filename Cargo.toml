@@ -1,0 +1,23 @@
+[workspace]
+members = [
+  "crates/capture",
+  "crates/encoder",
+  "crates/transport",
+  "crates/decoder",
+  "crates/renderer",
+  "crates/common",
+  "host",
+  "client",
+]
+resolver = "2"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+ffmpeg-next = "7"
+windows = { version = "0.56", features = ["Win32_Graphics_Dxgi"] }
+winit = "0.30"
+wgpu = "22"
+anyhow = "1"
+thiserror = "1"
+tracing = "1"
+tracing-subscriber = "1"
