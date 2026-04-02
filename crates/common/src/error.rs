@@ -1,6 +1,6 @@
 use thiserror::Error; 
 
-#[derice(Debug, Error)]
+#[derive(Debug, Error)]
 pub enum AppError {
 
    #[error("Capture error {0}")]

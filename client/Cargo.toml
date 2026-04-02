@@ -4,3 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+common = { version = "0.1.0", path = "../crates/common" }
+futures = "0.3.32"
+tokio = { workspace = true, features = ["full"] }
+tokio-tungstenite = "0.29.0"
+url = "2.5.8"
