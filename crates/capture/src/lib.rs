@@ -1,14 +1,6 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
+use common::{CaptureConfig, RawFrame, Result};
+use std::async::mpsc::Sender;
+pub fn run(_tx: Sender<RawFrame>, _config: CaptureConfig) -> Result<()> {
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
+    todo!("Capture service not completed yet")
 }
