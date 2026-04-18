@@ -1,6 +1,6 @@
-# local-p2p
+# Rendara
 
-**local-p2p** is a decentralized, cross-platform remote desktop and application streaming service. Analogous to "Steam Remote Play" but for the *entire machine*, it allows users to securely rent out or access powerful remote hardware from any client device (laptops, TVs, smartphones, etc.) with extremely low latency. 
+**Rendara** is a decentralized, cross-platform remote desktop and application streaming service. Analogous to "Steam Remote Play" but for the *entire machine*, it allows users to securely rent out or access powerful remote hardware from any client device (laptops, TVs, smartphones, etc.) with extremely low latency. 
 
 Rather than exposing the host's active physical desktop, the service dynamically generates and streams an **isolated, private graphical session**, ensuring the host owner’s privacy and machine usability remain perfectly intact while the renter plays games, edits videos, or executes heavy computational tasks seamlessly.
 
